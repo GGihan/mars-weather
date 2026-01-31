@@ -1,2 +1,2 @@
-# template-repo
-Just a basic template for me.
+# mars-weather
+A simple website, using Nasa's free api to display mars weather information.

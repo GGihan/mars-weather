@@ -1,5 +1,5 @@
 {
-  "name": "template-repo",
+  "name": "mars-weather",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -10,7 +10,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/GGihan/template-repo.git"
+    "url": "git+https://github.com/GGihan/mars-weather.git"
   },
   "keywords": [],
   "author": "",
