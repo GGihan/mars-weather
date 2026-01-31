@@ -1,4 +1,32 @@
 body {
-  background-color: #f0f0f0;
-  font-family: sans-serif;
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.mars-card {
+    background: linear-gradient(145deg, #c1440e, #6a2506);
+    border-radius: 15px;
+    padding: 2rem;
+    width: 300px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    text-align: center;
+}
+
+.metric {
+    display: flex;
+    justify-content: space-between;
+    margin: 1rem 0;
+    font-size: 1.2rem;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    padding-bottom: 5px;
+}
+
+h1 {
+    text-align: center;
 }
