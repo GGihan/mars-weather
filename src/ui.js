@@ -1,6 +1,7 @@
 export default class WeatherUI {
     constructor() {
-        this.container = document.querySelector('#app');
+        this.appContainer = document.querySelector('#app');
+        this.cardContainer = null;
     }
     
     createElement(tag, className, text = '') {
@@ -20,12 +21,27 @@ export default class WeatherUI {
         return metricDiv;
     }
 
+    init({ onPrev, onNext }) {
+        this.appContainer.innerHTML = '';
+        this.appContainer.classList.add('app-shell');
+
+        const prevBtn = this.createElement('button', 'nav-arrow', '<');
+        prevBtn.addEventListener('click', onPrev);
+
+        this.cardContainer = this.createElement('div', 'card-stage');
+
+        const nextBtn = this.createElement('button', 'nav-arrow', '>');
+        nextBtn.addEventListener('click', onNext);
+
+        this.appContainer.append(prevBtn, this.cardContainer, nextBtn);
+    }
+
     render(data) {
-        this.container.textContent = '';
+        this.cardContainer.textContent = '';
 
         if (!data) {
-            const errorMsg = this.createElement('p', 'error', 'No weather data available.');
-            this.container.appendChild(errorMsg);
+            const errorMsg = this.createElement('p', 'error', 'No Data.');
+            this.cardContainer.appendChild(errorMsg);
             return;
         }
 
@@ -47,6 +63,6 @@ export default class WeatherUI {
         footer.appendChild(season);
 
         card.append(header, body, footer);
-        this.container.appendChild(card);
+        this.cardContainer.appendChild(card);
     }
 }
